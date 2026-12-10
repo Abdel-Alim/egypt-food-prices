@@ -1,0 +1,16 @@
+{
+  "months": 69,
+  "first_month": "2021-01",
+  "last_month": "2026-10",
+  "basket_index_first": 100.0,
+  "basket_index_last": 285.1,
+  "basket_cumulative_pct": 1.8510000000000004,
+  "basket_yoy_pct": 0.003166783954961394,
+  "basket_cost_first_egp": 160.22,
+  "basket_cost_last_egp": 373.8,
+  "rows_raw": 3720,
+  "rows_clean": 3720,
+  "commodities_total": 40,
+  "avg_yoy_items": 0.044001933382455255,
+  "items_yoy_above_20": 0
+}
